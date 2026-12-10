@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+state.json
+*.log
+*.log.*
+run.lock
